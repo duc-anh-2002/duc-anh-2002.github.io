@@ -9,9 +9,10 @@ redirect_from:
 
 Thank you for visiting! My name is Duc-Anh Nguyen. You can call me Duc Anh for short.
 <!-- In Vietnamese, my name is written as Nguyễn Đức Ánh. -->
-I'm a **first-year PhD student in Computer Science** at the **University of Virginia**, under the supervision of [Professor Hadi Daneshmand](https://hadidaneshmand.github.io/dhadi.html).
+<!-- I'm a **first-year PhD student in Computer Science** at the **University of Virginia**, under the supervision of  -->
+I'm a **first-year PhD student in Computer Science** at the **University of Virginia**, where I'm fortunate to be advised by [Professor Hadi Daneshmand](https://hadidaneshmand.github.io/dhadi.html).
 
-Previously, I was an **AI Research Resident** at **Qualcomm AI Research** (formerly VinAI Research), advised by [Dr. Toan Tran](https://scholar.google.com.vn/citations?user=PnwSuNMAAAAJ&hl=vi), [Dr. Tung Pham](https://scholar.google.com/citations?hl=en&user=KcUuEKsAAAAJ&view_op=list_works), and [Prof. Tan Nguyen](https://tanmnguyen89.github.io/).
+Previously, I was an **AI Research Resident** at **Qualcomm AI Research** (formerly VinAI Research), where I had the privilege of working under the guidance of [Dr. Toan Tran](https://scholar.google.com.vn/citations?user=PnwSuNMAAAAJ&hl=vi), [Dr. Tung Pham](https://scholar.google.com/citations?hl=en&user=KcUuEKsAAAAJ&view_op=list_works), and [Prof. Tan Nguyen](https://tanmnguyen89.github.io/).
 <!--  -->
 <!-- (💡 You can switch between dark & light mode by clicking the button on the right of the CV) -->
 
