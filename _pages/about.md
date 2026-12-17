@@ -34,6 +34,7 @@ My research focuses on uncovering the mathematical principles underlying foundat
 
 <div class="news-scroll">
 <ul>
+  <li><strong>[Dec 2026]</strong> 🎉 Our paper <em>"Rethinking State-Control Dynamics for Unified and Efficient Transformer Adaptation"</em> (SURF) has been accepted to <strong>ICLR 2027</strong>! 🎊</li>
   <li><strong>[Sep 2026]</strong> 🎉 <a href="https://arxiv.org/abs/2606.31397"><em>"Mixture-of-Control: State-Aware Fine-Tuning for Transformer-based Models"</em></a> has been accepted to <strong>NeurIPS 2026</strong>! 🎊 See you in <strong>Atlanta, Georgia, USA</strong> this December 🇺🇸 (and my friend will be presenting it in <strong>Sydney, Australia</strong> 🇦🇺)!</li>
   <li><strong>[Aug 2026]</strong> 🎓 I started my PhD in Computer Science at the <strong>University of Virginia</strong>, under the supervision of <a href="https://hadidaneshmand.github.io/dhadi.html" target="_blank">Professor Hadi Daneshmand</a>!</li>
   <li><strong>[Jul 2026]</strong> 📋 Our third paper <em>"Rethinking State-Control Dynamics for Unified and Efficient Transformer Adaptation"</em> is approved for patent filing at Qualcomm.</li>
@@ -258,21 +259,27 @@ My research focuses on uncovering the mathematical principles underlying foundat
 </div>
 
 <p>
-  1. <strong>Mixture-of-Control: State-Aware Fine-Tuning for Transformer-based Models.</strong><br>
+  1. <strong>Rethinking State-Control Dynamics for Unified and Efficient Transformer Adaptation.</strong><br>
+  <u>Duc-Anh Nguyen</u>, Minh Phuc Truong, Truong Nguyen, Dinh Phung, Toan Tran<br>
+  <em>International Conference on Learning Representations</em> (ICLR 2027).
+</p>
+
+<p>
+  2. <strong>Mixture-of-Control: State-Aware Fine-Tuning for Transformer-based Models.</strong><br>
   <u>Duc-Anh Nguyen</u>*, Tien Ngoc Luu*, Tung Pham, Toan Tran<br>
   <em>Advances in Neural Information Processing Systems</em> (NeurIPS 2026).
   <a href="https://arxiv.org/abs/2606.31397" class="badge badge-green">arXiv</a>
 </p>
 
 <p>
-  2. <strong>Artificial Intelligence in Metal Additive Manufacturing: Current Status, Challenges, and Future Developments.</strong><br>
+  3. <strong>Artificial Intelligence in Metal Additive Manufacturing: Current Status, Challenges, and Future Developments.</strong><br>
   <u>Duc-Anh Nguyen</u>*, Bui Truong Giang Le*, Van Anh Nguyen, Minh Tuan Vu, Manh Ha Bui, Minh Thanh Le, Trong Duc Nguyen, Tien Dung Hoang, Xuan Hai Le<br>
   <em>Journal of Intelligent Manufacturing</em> (Q1), Impact Factor: 7.4, 2025.
   <a href="https://link.springer.com/article/10.1007/s10845-025-02771-6" class="badge badge-blue">link</a>
 </p>
 
 <p>
-  3. <strong>Selective Sinkhorn Routing for Improved Sparse Mixture of Experts.</strong><br>
+  4. <strong>Selective Sinkhorn Routing for Improved Sparse Mixture of Experts.</strong><br>
   <u>Duc-Anh Nguyen</u>, Huu Binh Ta, Nhuan Le Duc, Tan Minh Nguyen, Toan Tran<br>
   <em>International Conference on Machine Learning</em> (ICML 2026) Workshop, AdaptFM.
   <a href="https://arxiv.org/abs/2511.08972" class="badge badge-green">arXiv</a>
