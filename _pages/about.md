@@ -34,10 +34,10 @@ My research focuses on uncovering the mathematical principles underlying foundat
 
 <div class="news-scroll">
 <ul>
-  <li><strong>[Dec 2026]</strong> 🎉 Our paper <em>"Rethinking State-Control Dynamics for Unified and Efficient Transformer Adaptation"</em> (SURF) has been accepted to <strong>ICLR 2027</strong>! 🎊</li>
+  <li><strong>[Dec 2026]</strong> 🎉 Our paper <a href="https://openreview.net/forum?id=7aR4MBcPBF"><em>"Rethinking State-Control Dynamics for Unified and Efficient Transformer Adaptation"</em></a> (SURF) has been accepted to <strong>ICLR 2027</strong>! 🎊</li>
   <li><strong>[Sep 2026]</strong> 🎉 <a href="https://arxiv.org/abs/2606.31397"><em>"Mixture-of-Control: State-Aware Fine-Tuning for Transformer-based Models"</em></a> has been accepted to <strong>NeurIPS 2026</strong>! 🎊 See you in <strong>Atlanta, Georgia, USA</strong> this December 🇺🇸 (and my friend will be presenting it in <strong>Sydney, Australia</strong> 🇦🇺)!</li>
   <li><strong>[Aug 2026]</strong> 🎓 I started my PhD in Computer Science at the <strong>University of Virginia</strong>, under the supervision of <a href="https://hadidaneshmand.github.io/dhadi.html" target="_blank">Professor Hadi Daneshmand</a>!</li>
-  <li><strong>[Jul 2026]</strong> 📋 Our third paper <em>"Rethinking State-Control Dynamics for Unified and Efficient Transformer Adaptation"</em> is approved for patent filing at Qualcomm.</li>
+  <li><strong>[Jul 2026]</strong> 📋 Our third paper <a href="https://openreview.net/forum?id=7aR4MBcPBF"><em>"Rethinking State-Control Dynamics for Unified and Efficient Transformer Adaptation"</em></a> is approved for patent filing at Qualcomm.</li>
   <li><strong>[May 2026]</strong> 🎉 My two first-author papers at <strong>Qualcomm</strong> have been accepted at <strong>ICML 2026 workshops</strong>: <a href="https://arxiv.org/abs/2511.08972"><em>"Selective Sinkhorn Routing for Improved Sparse Mixture of Experts"</em></a> at <a href="https://icml.cc/virtual/2026/75153">AdaptFM</a> and <a href="https://arxiv.org/abs/2606.31397"><em>"Mixture-of-Control: State-Aware Fine-Tuning for Transformer-based Models"</em></a> at <a href="https://icml.cc/virtual/2026/workshop/54076">CoLoRAI</a>. See you in <strong>Seoul, South Korea</strong> this July 🇰🇷!</li>
   <li><strong>[Mar 2026]</strong> 🎓 I am thrilled to be admitted to <strong>Tufts University</strong> for a PhD in Electrical and Computer Engineering and <strong>National University of Singapore (NUS)</strong> for a PhD in Computer Science!</li>
   <li><strong>[Jan 2026]</strong> 🎓 I am thrilled to be admitted to the <strong>University of Virginia</strong> as a PhD student in Computer Science, starting Fall 2026!</li>
@@ -262,6 +262,7 @@ My research focuses on uncovering the mathematical principles underlying foundat
   1. <strong>Rethinking State-Control Dynamics for Unified and Efficient Transformer Adaptation.</strong><br>
   <u>Duc-Anh Nguyen</u>, Minh Phuc Truong, Truong Nguyen, Dinh Phung, Toan Tran<br>
   <em>International Conference on Learning Representations</em> (ICLR 2027).
+  <a href="https://openreview.net/forum?id=7aR4MBcPBF" class="badge badge-blue">OpenReview</a>
 </p>
 
 <p>
