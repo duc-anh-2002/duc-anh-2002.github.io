@@ -270,6 +270,7 @@ My research focuses on uncovering the mathematical principles underlying foundat
   <u>Duc-Anh Nguyen</u>*, Tien Ngoc Luu*, Tung Pham, Toan Tran<br>
   <em>Advances in Neural Information Processing Systems</em> (NeurIPS 2026).
   <a href="https://arxiv.org/abs/2606.31397" class="badge badge-green">arXiv</a>
+  <a href="https://openreview.net/forum?id=zi0UrRKjku" class="badge badge-blue">OpenReview</a>
 </p>
 
 <p>
